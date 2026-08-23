@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dhxqeucjmt4fx"]
+
+[ext_resource type="Texture2D" uid="uid://djyyc0epf2jg8" path="res://305838.png" id="1_cmngm"]
+[ext_resource type="Script" uid="uid://ycksln58wn1i" path="res://egg.gd" id="1_wpg3m"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cmngm"]
+radius = 14.0
+height = 36.0
+
+[node name="Node2D" type="Node2D" unique_id=957806849]
+
+[node name="Chao" type="CharacterBody2D" parent="." unique_id=492209303]
+script = ExtResource("1_wpg3m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Chao" unique_id=1265908787]
+scale = Vector2(0.06923077, 0.069230765)
+texture = ExtResource("1_cmngm")
+
+[node name="Camera2D" type="Camera2D" parent="Chao" unique_id=1430393451]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chao" unique_id=1244672683]
+position = Vector2(-1, 1)
+shape = SubResource("CapsuleShape2D_cmngm")
