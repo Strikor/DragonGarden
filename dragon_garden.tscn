@@ -16,8 +16,15 @@ script = ExtResource("1_wpg3m")
 scale = Vector2(0.06923077, 0.069230765)
 texture = ExtResource("1_cmngm")
 
-[node name="Camera2D" type="Camera2D" parent="Chao" unique_id=1430393451]
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Chao" unique_id=1244672683]
 position = Vector2(-1, 1)
 shape = SubResource("CapsuleShape2D_cmngm")
+
+[node name="Camera2D" type="Camera2D" parent="Chao" unique_id=1430393451]
+
+[node name="Hatch Timer" type="Timer" parent="Chao" unique_id=793833393]
+wait_time = 5.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Chao/Hatch Timer" to="Chao" method="_on_hatch_timer_timeout"]
